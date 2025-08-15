@@ -1,0 +1,28 @@
+{
+  "name": "frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vue-leaflet/vue-leaflet": "github:vue-leaflet/vue-leaflet#master",
+    "@vueuse/core": "^13.6.0",
+    "axios": "^1.8.4",
+    "leaflet": "^1.9.4",
+    "lodash": "^4.17.21",
+    "lodash.debounce": "^4.0.8",
+    "point-in-polygon": "^1.1.0",
+    "vue": "^3.5.13",
+    "vue-leaflet": "^0.1.0",
+    "vue3-leaflet": "^1.0.50"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^28.0.6",
+    "@vitejs/plugin-vue": "^5.2.3",
+    "vite": "^6.2.3"
+  }
+}

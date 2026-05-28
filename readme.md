@@ -1,100 +1,260 @@
-# Teste - Busca de Operadoras de Saúde
+# 🏥 Health Insurance Search System
 
-## Descrição
+<p align="center">
+  <img src="https://img.shields.io/badge/Vue.js-Frontend-42b883?style=for-the-badge&logo=vue.js" />
+  <img src="https://img.shields.io/badge/Python-Backend-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/API-REST-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Responsive-Mobile%20Friendly-success?style=for-the-badge" />
+</p>
 
-Este projeto foi desenvolvido como um **teste de habilidades** para demonstrar como buscar, exibir e gerenciar informações de operadoras de saúde utilizando **Vue.js** no frontend e um backend simples com **Python**. A aplicação permite que o usuário pesquise operadoras por CNPJ, razão social ou cidade e visualize detalhes sobre cada uma delas. Além disso, possui um histórico de buscas e um modal de detalhes.
-
-### Funcionalidades
-
-- **Busca de Operadoras**: O usuário pode buscar operadoras de saúde pela razão social, CNPJ ou cidade.
-- **Exibição de Resultados**: As operadoras encontradas são exibidas em uma lista com informações básicas, como nome fantasia, CNPJ e localização.
-- **Modal de Detalhes**: Ao clicar em uma operadora, o usuário pode visualizar mais detalhes (Razão Social, Nome Fantasia, CNPJ e Localização) em um modal.
-- **Histórico de Busca**: A aplicação armazena as últimas buscas feitas pelo usuário, facilitando o retorno a pesquisas anteriores. O histórico pode ser visualizado e limpo.
-- **Carregamento e Erro**: A aplicação exibe uma mensagem de carregamento enquanto os resultados são recuperados e mostra mensagens de erro caso ocorra algum problema na busca.
-
-## Funcionalidades Implementadas
-
-1. **Busca de Operadoras de Saúde**:
-   - O usuário pode realizar buscas utilizando diferentes parâmetros (Razão Social, CNPJ ou Cidade).
-   
-2. **Modal de Detalhes**:
-   - Exibe informações completas sobre a operadora, como Nome Fantasia, CNPJ formatado e localização.
-
-3. **Histórico de Busca**:
-   - As buscas anteriores são armazenadas e podem ser acessadas facilmente.
-   - O histórico pode ser limpo a qualquer momento.
-
-4. **Responsividade**:
-   - A interface foi otimizada para ser utilizada em dispositivos móveis e desktop.
+<p align="center">
+Sistema web para busca e visualização de operadoras de saúde com frontend em Vue.js e backend em Python.
+</p>
 
 ---
 
-## Como Usar
+# 📌 Sobre o Projeto
 
-### Pré-requisitos
+Este projeto foi desenvolvido como um **teste técnico** com o objetivo de demonstrar habilidades em:
 
-Para rodar a aplicação localmente, você precisará de:
+* ⚡ Desenvolvimento Frontend com **Vue.js**
+* 🐍 Desenvolvimento Backend com **Python**
+* 🔎 Consumo de API e manipulação de dados
+* 🎨 Criação de interfaces responsivas
+* 📦 Gerenciamento de estado e experiência do usuário
 
-- **Node.js**: [Baixe e instale o Node.js](https://nodejs.org/)
-- **npm** (gerenciador de pacotes do Node.js) ou **yarn**.
-- **Python 3.x** (para rodar o backend).
-- **pip** (gerenciador de pacotes do Python).
+A aplicação permite pesquisar operadoras de saúde por diferentes parâmetros e visualizar detalhes completos de cada operadora de forma simples e intuitiva.
 
-### Instalação
+---
 
-1. Clone o repositório para sua máquina local:
+# ✨ Funcionalidades
 
-    ```bash
-    git clone https://github.com/seu-usuario/nome-do-repositorio.git
-    ```
+## 🔍 Busca Inteligente
 
-2. Acesse a pasta do projeto:
+O usuário pode buscar operadoras utilizando:
 
-    ```bash
-    cd nome-do-repositorio
-    ```
+* Razão Social
+* CNPJ
+* Cidade
 
-3. Instale as dependências do frontend:
+---
 
-    Usando npm:
+## 📋 Exibição de Resultados
 
-    ```bash
-    npm install
-    ```
+As operadoras encontradas são exibidas em cards/listas contendo:
 
-    Ou usando yarn:
+* Nome Fantasia
+* CNPJ
+* Cidade / Estado
 
-    ```bash
-    yarn install
-    ```
+---
 
-4. Acesse a pasta do backend:
+## 🪟 Modal de Detalhes
 
-    ```bash
-    cd backend
-    ```
+Ao selecionar uma operadora, um modal exibe informações completas:
 
-5. Instale as dependências do backend:
+* Razão Social
+* Nome Fantasia
+* CNPJ formatado
+* Localização
 
-    ```bash
-    pip install -r requirements.txt
-    ```
+---
 
-### Rodando o Projeto
+## 🕘 Histórico de Buscas
 
-#### Frontend
+A aplicação armazena automaticamente as últimas pesquisas realizadas pelo usuário.
 
-Para rodar o frontend, execute o comando:
+Recursos disponíveis:
 
-Usando npm:
+* Visualizar histórico
+* Reutilizar buscas anteriores
+* Limpar histórico
+
+---
+
+## 📱 Responsividade
+
+Interface adaptada para:
+
+* 💻 Desktop
+* 📱 Smartphones
+* 📲 Tablets
+
+---
+
+# 🧰 Tecnologias Utilizadas
+
+| Tecnologia                                                                                                                   | Função                               |
+| ---------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="18"/> **Vue.js**               | Interface Frontend                   |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18"/> **JavaScript** | Lógica da aplicação                  |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18"/> **Python**             | Backend/API                          |
+| 🌐 **REST API**                                                                                                              | Comunicação entre frontend e backend |
+| 🎨 **CSS3**                                                                                                                  | Estilização da interface             |
+
+---
+
+# ⚙️ Fluxo da Aplicação
+
+```mermaid
+flowchart TD
+    A[🔍 Usuário realiza busca] --> B[🌐 Requisição para API]
+    B --> C[🐍 Backend Python]
+    C --> D[📦 Processamento dos dados]
+    D --> E[📋 Retorno das operadoras]
+    E --> F[🖥 Exibição no frontend]
+    F --> G[🪟 Modal de detalhes]
+```
+
+---
+
+# 🚀 Instalação
+
+## 1️⃣ Clone o repositório
+
+```bash
+git clone https://github.com/seu-usuario/nome-do-repositorio.git
+```
+
+---
+
+## 2️⃣ Acesse a pasta do projeto
+
+```bash
+cd nome-do-repositorio
+```
+
+---
+
+# 📦 Instalação do Frontend
+
+## Usando npm
+
+```bash
+npm install
+```
+
+## Ou usando yarn
+
+```bash
+yarn install
+```
+
+---
+
+# 🐍 Instalação do Backend
+
+## Acesse a pasta backend
+
+```bash
+cd backend
+```
+
+## Instale as dependências
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+# ▶️ Executando o Projeto
+
+## Frontend
+
+Execute:
 
 ```bash
 npm run dev
 ```
 
-Em outro terminal, execute o backend:
+Ou:
+
+```bash
+yarn dev
+```
+
+---
+
+## Backend
+
+Em outro terminal:
 
 ```bash
 python server.py
 ```
+
+---
+
+# 📂 Estrutura do Projeto
+
+```bash
+.
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
+├── backend/
+│   ├── server.py
+│   ├── requirements.txt
+│   └── database/
+│
+└── README.md
+```
+
+---
+
+# 🖥 Interface do Sistema
+
+## Funcionalidades da Interface
+
+✔ Campo de busca dinâmica
+✔ Lista de operadoras
+✔ Modal de detalhes
+✔ Histórico de pesquisas
+✔ Tratamento de erros
+✔ Indicador de carregamento
+
+---
+
+# 🔒 Tratamento de Estados
+
+A aplicação possui tratamento para:
+
+* ⏳ Loading
+* ❌ Erros de requisição
+* ⚠ Nenhum resultado encontrado
+* 🔄 Atualização dinâmica dos dados
+
+---
+
+# 📈 Possíveis Melhorias Futuras
+
+* 🔐 Sistema de autenticação
+* 📊 Dashboard administrativo
+* ⭐ Favoritar operadoras
+* 📄 Exportação de resultados
+* 🧠 Busca inteligente com filtros avançados
+* ☁ Deploy em nuvem
+
+---
+
+# 🤝 Contribuição
+
+Contribuições são bem-vindas!
+
+1. Faça um Fork
+2. Crie uma branch
+3. Commit suas alterações
+4. Abra um Pull Request
+
+---
+
+# 📄 Licença
+
+Este projeto está sob a licença MIT.
+
+---
+
 
